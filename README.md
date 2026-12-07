@@ -63,13 +63,14 @@ It tracks key KPIs such as total applications, funded and received amounts, aver
 ## 📈 Dashboard Pages
 
 ### 1. Summary
-<img width="1330" height="740" alt="image" src="https://github.com/user-attachments/assets/5d0c39eb-84b3-4dbd-8ca0-f679f5e9e06e" />
+<img width="1278" height="717" alt="image" src="https://github.com/user-attachments/assets/bce3645e-8b69-46e9-8b03-98610ea26394" />
 
 ### 2. Overview
-<img width="1327" height="745" alt="image" src="https://github.com/user-attachments/assets/5aaafa7a-4b85-48d7-8fa3-192d5da9e3a9" />
+<img width="1283" height="726" alt="image" src="https://github.com/user-attachments/assets/0020b813-1ad5-4ba2-9194-135c52365d52" />
 
 ### 3. Details
-<img width="1330" height="742" alt="image" src="https://github.com/user-attachments/assets/5aa8a803-8900-4af2-b182-d27a000cb7e4" />
+<img width="1281" height="717" alt="image" src="https://github.com/user-attachments/assets/1f816acf-79c3-482d-8590-eb97b4957752" />
+
 
 ## 💡 Key Insights
 
