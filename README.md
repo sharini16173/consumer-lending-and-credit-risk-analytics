@@ -5,7 +5,7 @@
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
----
+
 
 ## 📂 Repository Structure
 
@@ -21,7 +21,7 @@
     │   └── details_dashboard.png            # Page 3: Granular Loan Details table
     └── README.md                            # Complete project documentation
 
----
+
 
 ## 📌 Executive Summary
 This end-to-end Credit Risk & Lending Analytics project evaluates **38,576 bank loan applications** representing **$435.8M in total funded capital** and **$473.1M in total repayments received**. Using **MySQL** for backend KPI validation and **Power BI** for a three-page executive dashboard, the solution enables lending and risk teams to monitor portfolio health, track Month-to-Date (MTD) and Month-over-Month (MoM) growth, isolate default exposure (Good vs. Bad Loans), and drill down into individual borrower profiles.
